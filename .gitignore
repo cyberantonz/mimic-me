@@ -1,0 +1,24 @@
+# mimic-me runtime data: never commit
+*.sqlite3
+*.sqlite3-*
+facts.md
+mimic_me.log
+mimic_me.lock
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# Tooling
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+junit/

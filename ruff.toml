@@ -1,0 +1,16 @@
+extend-exclude = []
+fix = true
+line-length = 120
+lint.extend-select = ["ASYNC", "EXE", "FA", "I", "PIE", "PTH", "RSE", "SLOT", "T10", "T20", "TID", "UP"]
+lint.extend-safe-fixes = ["UP006", "UP007", "UP038", "UP035"]
+target-version = "py39"
+
+[format]
+skip-magic-trailing-comma = true
+
+[lint.flake8-type-checking]
+strict = true
+
+[lint.isort]
+known-first-party = ["mimic_me"]
+split-on-trailing-comma = false
