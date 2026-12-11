@@ -22,3 +22,6 @@ dist/
 coverage.xml
 htmlcov/
 junit/
+
+# IDE
+.idea/
