@@ -21,9 +21,9 @@ if TYPE_CHECKING:
 Runner = Callable[[str], str]
 
 UPDATE_TEMPLATE = """\
-You maintain a Markdown file of facts about HOW one person (Anton) talks when writing prompts \
+You maintain a Markdown file of facts about HOW one person talks when writing prompts \
 to an AI coding assistant. The goal is that someone could later write exactly like this person. \
-Refer to them by name or as "they"; do not assume pronouns.
+Refer to them as "they"; do not assume pronouns.
 
 Track style, not subject matter: languages and when they switch between them, register and tone, \
 typical length and structure, punctuation, capitalisation, typos and slang, recurring words and \
